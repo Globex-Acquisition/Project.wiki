@@ -26,7 +26,7 @@ Every person on your team is an asset. This is your chance to discover the hidde
 
 • Lars’s key strength is communication and keeping everyone updated on what is expected of us.
 
-• Courtney’s key strength is organization and ensuring that we meet deadlines and completing all tasks that are required.
+• Gina's key strength is working hard to get everything done.
 
 • DJ’s key strength is that he is focused and organized. He plans to use these skills to help motivate us.
 
