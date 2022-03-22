@@ -10,7 +10,6 @@ Click Save
 Add Phase 1  
 Go to VPN and IPsec. Add P1 using the below specifications.  
 VPN tunnel specifications:  
-Phase 1  
 Protocol: IKEv2  
 Remote Gateway: Enter the public IP address of the other network  
 Method: Mutual Preshared Key  
