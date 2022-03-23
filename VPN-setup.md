@@ -41,7 +41,7 @@ Action: Pass
 Interface: IPsec  
 Address family: IPv4  
 Protocol: choose what traffic to let through  
-Source: Network, IP of the other network  
+Source: Network IP of the other network  
 Destination: LAN  
 
 
