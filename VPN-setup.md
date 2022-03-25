@@ -1,5 +1,7 @@
 Pfsense VPN setup with ipsec
 
+https://docs.google.com/document/d/1VrHbSk22RWQOGSvkyySOzz_SXj3DZzwF1JhfGQhwg-M/edit?usp=sharing
+
 Prepare both pfSense devices to handle the VPN connection.  
 Go to VPN, IPsec, and Advanced Settings tab  
 Set IKE SA, IKE Child SA, and Configuration Backend to Diag  
